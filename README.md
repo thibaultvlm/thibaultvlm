@@ -85,9 +85,9 @@ J’adore héberger des serveurs, optimiser des environnements Windows/Linux et 
 
 ## 🧩 Projets en cours
 
-- 🚀 **Voxar** – application de communication 
-- 🛠️ **Serveurs de jeux (ARK, Minecraft, Eco)** – hébergement & optimisation  
-- ⚙️ **Scripts Windows / Linux** – automatisation & maintenance
+- 🚀 **Voxar** – Suite d'application (Docs, Calcs, Slides, Chat, Drive, Mail, Drop et Visio)
+- 🛠️ **PIGEO Gestionnaire de serveur de JV (ARK, Minecraft, Eco)** – hébergement & optimisation  
+- ⚙️ **Voxar OS** – OS optimisé pour le JV et la bureautique (Start Project)
 
 ---
 
